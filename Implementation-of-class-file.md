@@ -31,6 +31,10 @@ Penalties. Possibly unnecessary (default is 50)
 This package allows the document to be copyable and searchable.
 ```latex
 \RequirePackage{cmap}
+```
+
+For colours and boxes
+```latex
 \RequirePackage{xcolor}
 \RequirePackage{amsmath}
 \RequirePackage{amssymb}
@@ -40,22 +44,6 @@ This package allows the document to be copyable and searchable.
   \usetikzlibrary{decorations.text}
   \usetikzlibrary{decorations.pathmorphing}
   \usetikzlibrary{patterns,arrows,decorations.pathreplacing} % for waterfalls
-\RequirePackage{float}
-\RequirePackage{placeins}
-\RequirePackage{afterpage}
-\frenchspacing
-\RequirePackage[activate=true, expansion, final, kerning=true, spacing=true]{microtype}
-%\microtypecontext{spacing=nonfrench}
-% http://tex.stackexchange.com/questions/303457/setprotrusion-with-helvetica-on-specific-characters
-\SetProtrusion
-   [ name     = T1-phv,      % the name is optional
-     load     = T1-default ] % first load `T1-default` settings
-   { encoding = T1,
-     family   = phv }        % use for Helvetica family
-   {
-     \textendash = {-25, }, \textemdash = {-25, }  % cancel out left protrusion
-   }
-
 % ------
 % Grattan colors
 \definecolor{Orange}{HTML}{F68B33}
@@ -69,6 +57,35 @@ This package allows the document to be copyable and searchable.
 \definecolor{theGrey}{HTML}{6A737B}
 \definecolor{AuthorPage}{RGB}{160,34,38}
 \definecolor{AuthorGrey}{RGB}{174,174,174}
+```
+
+```latex
+\RequirePackage{float}
+```
+
+
+```latex
+\RequirePackage{placeins}
+\RequirePackage{afterpage}
+```
+
+Spacing between words and between sentences, and the construction of paragraphs. And the tracking and kerning of specific characters.
+```latex
+\frenchspacing
+\RequirePackage[activate=true, expansion, final, kerning=true, spacing=true]{microtype}
+%\microtypecontext{spacing=nonfrench}
+% http://tex.stackexchange.com/questions/303457/setprotrusion-with-helvetica-on-specific-characters
+\SetProtrusion
+   [ name     = T1-phv,      % the name is optional
+     load     = T1-default ] % first load `T1-default` settings
+   { encoding = T1,
+     family   = phv }        % use for Helvetica family
+   {
+     \textendash = {-25, }, \textemdash = {-25, }  % cancel out left protrusion
+   }
+```
+
+```latex
 % See http://tex.stackexchange.com/questions/8510/reduce-size-of-bullet-character-in-lists
 % Purpose to enlarge and subsequently raise the bullet
 % see also \renewcommand{\labelitemi}{\raise .5ex\hbox{\tiny$\bullet$}}
@@ -81,13 +98,26 @@ This package allows the document to be copyable and searchable.
 \newcommand{\myhline}{\noalign{\global\arrayrulewidth1pt}\hline
                       \noalign{\global\arrayrulewidth1pt}}
 
+```
 
+Allow inclusion of graphic files.
+```latex
 \RequirePackage{graphicx}
+```
+
+Display of tabulars.
+```latex
 \RequirePackage{booktabs}
+```
+
+Prevent widows.
+```latex
 % No widows
 \RequirePackage[all]{nowidow}
+```
 
-% Arial font
+Allow UTF-8 input characters (like é and 
+```latex
 \RequirePackage[utf8]{inputenc}
 \RequirePackage[T1]{fontenc}
 \RequirePackage{lmodern}
