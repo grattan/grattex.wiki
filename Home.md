@@ -14,5 +14,17 @@ To begin the overview, we need to jump into some jargon.
 LaTeX is a program that converts a plain text file, called the **tex source file** into a pdf. 
 
 
+# IDEs
+The **integrated development environment** for LaTeX is the program you actually use to author a report (as opposed to `pdflatex` which is a program operated from the command line to turn your `.tex` source file into a formatted pdf.
+
+There are several IDEs for LaTeX, a complete list of which can be found at http://tex.stackexchange.com/questions/339/latex-editors-ides 
+
+We recommend:
+
+## Sharelatex
+
+ShareLaTeX is an online editor, where the compilation is run on a server.
+
+
 
 
