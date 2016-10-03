@@ -1,0 +1,1 @@
+This page shows you how to use the ShareLaTeX.com IDE for Grattan reports.
