@@ -25,6 +25,15 @@ We recommend:
 
 ShareLaTeX is an online editor, where the compilation is run on a server.
 
+## Sublime Text 3
+
+Sublime Text 3 is a local application. 
+
+## RStudio
+
+RStudio is another IDE for LaTeX, though more suitable for weaving knitr documents.
+
+
 
 
 
