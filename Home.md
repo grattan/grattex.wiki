@@ -25,6 +25,14 @@ We recommend:
 
 ShareLaTeX is an online editor, where the compilation is run on a server.
 
+The main features it has are:
+* no need for desktop installation (can start using straight away)
+* real-time collaboration (multiple users editing the same document simultaneously)
+* syncs to Dropbox and GitHub (added security, convenient for uploading charts/images)
+* syncs to Mendeley (for bibliography management)
+* user-friendly features (e.g. autocomplete, reference look-up, spell-checker, error assistance)
+* can view PDF output next to source code
+
 ## Sublime Text 3
 
 Sublime Text 3 is a local application. 
