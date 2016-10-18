@@ -34,6 +34,8 @@ The main features it has are:
 * track-changes/history feature (colour-coded by user, automatically saved for entire history of document)
 * can view PDF output next to source code
 
+To sign up for a ShareLaTeX account, go [here](https://www.sharelatex.com/register). It is free to register, but there are benefits to getting a paid account -- talk to AMac to arrange this. 
+
 ## Sublime Text 3
 
 Sublime Text 3 is a local application. 
