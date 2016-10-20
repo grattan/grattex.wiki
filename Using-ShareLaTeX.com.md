@@ -21,14 +21,28 @@ The middle window contains the source code of the file that is currently open (h
 
 The window on the right gives you a preview of the most recently compiled document (the PDF output). It is also possible to download this PDF if you prefer to view it at a higher resolution. Note that double clicking anywhere on text in the PDF will take you to the location in the source code.
 
-# Adding a chapter
+The menu can be found at the top left of the screen. From here it is possible to change the font size and colour scheme of the editor, as well as link your Dropbox, GitHub, and Mendeley accounts.
 
-# Adding charts
+# Adding new elements to the document
 
-# Adding comments
+## Adding a chapter
+
+## Adding charts
+
+## Adding references
 
 # Editing and version control
+
+## Adding comments to the PDF
+
+## Using track changes
+
+## Saving a pre-edited version
 
 # Backups
 
 # Debugging (specific to ShareLaTeX)
+
+## Dealing with errors and warnings
+
+## Dealing with slow compile times or compile timeouts
