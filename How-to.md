@@ -1,0 +1,43 @@
+
+
+# Cross-references
+
+## Quick reference
+
+* Use `\label` where the cross-reference should point to
+* Use `\Vref` or `\Cref` at the point in the text where the cross-reference should be.
+
+## Vref vs Cref
+Use Vref if you want a page reference to appear if the cross-reference and the label appear on different pages. Use Cref for just the reference. 
+
+Vref
+> See Figure 1 on the following page for further illustration.
+
+Cref
+> See Figure 1 for further illustration.
+
+## Long
+
+A cross-reference at `A` to a point `B` requires a command at the point `B` which defines its location and a command at `A` referring to `B`. Let's assume you're referring to a figure.
+
+The command at `B` (the figure you are referring to) is `\label`. It has a single argument `key` which needs to be unique. 
+
+**`\label` needs to appear after the command producing the relevant number**
+
+**Wrong:**
+
+```latex
+\begin{figure}
+\label{fig:my-figure}
+\caption{My figure}
+\includegraphics{my-figure.pdf}
+\end{figure}
+```
+
+**Correct:**
+```latex
+\begin{figure}
+\caption{My figure\label{fig:my-figure}}
+\includegraphics{my-figure.pdf}
+\end{figure}
+```
