@@ -1,6 +1,7 @@
 Converting from docx to tex consists of a number of laborious steps:
 
 1. Running `pandoc` on the docx file to produce a raw tex file
+2. Separate sentences uses `grattanReporter::separate_sentences`.
 2. Removing tables, figures, the front matter, and the back matter.
 2. Removing spurious Word formatting that was respected by `pandoc`.
 3. Confirming the tex file compiles as-is.
@@ -21,4 +22,6 @@ Then open up a command prompt or terminal, `cd` to your director, then type
 pandoc --no-wrap --chapters -s foo.docx -o bar.tex
 ```
 
-(if `pandoc` complains about `--no-wrap` try `--wrap=non`
+(if `pandoc` complains about `--no-wrap` try `--wrap=none`.)
+
+The `--no-wrap` tells pandoc to put all paragraphs on a single line, rather than line-breaking where the `docx` line-broke. `--chapters` says that the highest level of sections is `\chapter` not `\section`.)
