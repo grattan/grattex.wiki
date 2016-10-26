@@ -44,16 +44,11 @@ where 'chartpack.pdf' is the filename of your chartpack, and 'X' is the page num
 To put your chart in a figure environment, the full code is:
 
 `\begin{figure}`  
-`\caption{Chart title}`
-
-`\units{Chart subtitle}`
-
-`\includegraphics[page=X]{atlas/chartpack.pdf} \label{fig:chartXref}`
-
-`\notes{Notes}`
-
-`\source{Grattan analysis of \textcites{source1}{source2}}`
-
+`\caption{Chart title}`  
+`\units{Chart subtitle}`  
+`\includegraphics[page=X]{atlas/chartpack.pdf} \label{fig:chartXref}`  
+`\notes{Notes}`  
+`\source{Grattan analysis of \textcites{source1}{source2}}`  
 `\end{figure}`
 
 where 'X' refers to the slide number of the chart, 'chartpack.pdf' is the filename of the chartpack, and 'fig:chartXref' is the cross-reference label applied to the chart.
