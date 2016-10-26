@@ -44,7 +44,6 @@ where 'chartpack.pdf' is the filename of your chartpack, and 'X' is the page num
 To put your chart in a figure environment, the full code is:
 
 `\begin{figure}`
-
 `\caption{Figure Title}`
 
 ## Adding references
