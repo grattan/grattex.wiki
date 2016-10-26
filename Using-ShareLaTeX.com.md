@@ -141,9 +141,20 @@ To insert a reference in the text, within a chart source, or within a longer foo
 
 # Editing and version control
 
-Because ShareLaTeX updates in real time, multiple authors can work on the document at the same time.
+Because ShareLaTeX updates in real time, multiple authors can work on the document at the same time. This means the online version is always the 'master'. It is possible to draft in another program (e.g. Microsoft Word) and then upload text to ShareLaTeX.
 
 ## Adding comments to the PDF
+
+First, you need to add two commands that allow you to add comments:
+
+```latex
+\newcommand{\name}[1]{\todo[color=Color2,size=\scriptsize]{\textbf{Name:} #1}}
+\newcommand{\namei}[1]{\todo[color=Color2,size=\scriptsize,inline]{\textbf{Name:} #1}}
+```
+
+Replace 'name' with your own Name. You can also change the background colour of the comments (Color1, Color2, Color3 and Color4 are usually best).
+
+There are two types of comments. A margin comment (`\name`) will appear in the document margin, while an inline comment (`\namei`) will appear within the text. You cannot use margin comments within footnotes, boxes or figure environments &ndash; use inline comments instead.
 
 ## Using track changes
 
