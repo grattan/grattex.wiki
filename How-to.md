@@ -1,5 +1,12 @@
 
 
+# Get help on something that's not here
+
+https://en.wikibooks.org/wiki/LaTeX is a great resource (but more than you will probably need)
+
+http://tex.stackexchange.com/ for an excellent Q&A site for advanced questions. 
+
+
 # Cross-references
 
 ## Quick reference
