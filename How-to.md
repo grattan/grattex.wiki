@@ -6,6 +6,10 @@ https://en.wikibooks.org/wiki/LaTeX is a great resource (but more than you will 
 
 http://tex.stackexchange.com/ for an excellent Q&A site for advanced questions. 
 
+# Insert a figure
+
+Firstly, you need to prepare the image you want to include as your figure. 
+
 
 # Cross-references
 
