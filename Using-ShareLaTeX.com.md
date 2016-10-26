@@ -41,7 +41,7 @@ To insert a chart from the chartpack, use the command:
 
 where 'chartpack.pdf' is the filename of your chartpack, and 'X' is the page number of the chart you want to insert.
 
-To put your chart in a figure environment, the full code is:
+To put your chart in a figure environment, copy and paste the following code and edit accordingly:
 
 `\begin{figure}`  
 `\caption{Chart title}`  
@@ -51,11 +51,35 @@ To put your chart in a figure environment, the full code is:
 `\source{Grattan analysis of \textcites{source1}{source2}}`  
 `\end{figure}`
 
-where 'X' refers to the slide number of the chart, 'chartpack.pdf' is the filename of the chartpack, and 'fig:chartXref' is the cross-reference label applied to the chart.
+where 'X' refers to the slide number of the chart, 'chartpack.pdf' is the filename of the chartpack, 'fig:chartXref' is the cross-reference label applied to the chart, while 'source1' and 'source2' are reference keys.
 
-Note that 
+If you make an update to your charts in PowerPoint, all you need to do it overwrite the `.pdf` file and LaTeX will update the charts on the next compile.
 
 ## Adding references
+
+References are stored in a `.bib` file. The template includes a file `bibliography.bib` with some example references, but it is possible to add a new bibliography (and there is no limit to how many bibliographies you can have). To add a new bibliography, click 'new file' and save it to your repository using a `.bib` extension. You will need to add a line to 'preamble.tex' to ensure that LaTeX will read your bibliography:
+
+`\addbibresource{bibliography_name.bib}`
+
+There are a number of ways you can add a new reference to a bibliography.
+
+### From scratch
+
+LaTeX has many reference types that can be added to a bibliography, but nearly all references can be inserted using one of two types: 'misc' (miscellaneous) 'article'. To insert a new reference into your bibliography from scratch, copy and paste the following code and edit accordingly:
+
+`@misc{dixonnassios2016companytax,  
+ title={Modelling the impacts of a cut to company tax in Australia},`
+ author={Dixon, J. M. and Nassios, J.},
+ year={2016},
+ note={Centre of Policy Studies Working Paper No. G-260, April 2016},
+ url={http://www.copsmodels.com/ftp/workpapr/g-260.pdf}
+ }
+
+### From Google Scholar
+
+### From Mendeley or an external reference manager (e.g. JabRef)
+
+### Insert a reference into the document
 
 # Editing and version control
 
