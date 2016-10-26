@@ -68,7 +68,7 @@ To put your chart in a figure environment, copy and paste the following code and
 \end{figure}
 ```
 
-where 'X' refers to the slide number of the chart, 'chartpack.pdf' is the filename of the chartpack, 'fig:chartXref' is the cross-reference label applied to the chart, while 'source1' and 'source2' are reference keys (use '\textcite{}' rather than 'textcites{}{}' if you only have a single source).
+where 'X' refers to the slide number of the chart, 'chartpack.pdf' is the filename of the chartpack, 'fig:chartXref' is the cross-reference label applied to the chart, while 'source1' and 'source2' are reference keys (use ```latex\textcite{}``` rather than ```latex\textcites{}{}``` if you only have a single source).
 
 If you make an update to your charts in PowerPoint, all you need to do it overwrite the `.pdf` file and LaTeX will update the charts on the next compile.
 
