@@ -118,11 +118,13 @@ To insert a reference(s) as a footnote, use the following code:
 
 `\footcite{source1}` or `\footcites{source1}{source2}` or `\footcites[][11]{source1}[][22--35]{source2}`
 
-where 'source1' and 'source2' are the reference keys in the `.bib` file. Including [][##] will add page numbers to the reference.
+where 'source1' and 'source2' are the reference keys in the `.bib` file. Including `[][##]` will add page numbers to the reference (the example above would produce p. 11 and pp. 22-35).
 
 To insert a reference in the text, within a chart source, or within a longer footnote, use `\textcite{}` or `\textcites{}{}` in the same way.
 
 # Editing and version control
+
+Because ShareLaTeX updates in real time, multiple authors can work on the document at the same time.
 
 ## Adding comments to the PDF
 
@@ -137,3 +139,5 @@ To insert a reference in the text, within a chart source, or within a longer foo
 ## Dealing with errors and warnings
 
 ## Dealing with slow compile times or compile timeouts
+
+# Working offline
