@@ -11,6 +11,8 @@ Open an account on https://www.sharelatex.com/register. It is free to register, 
 
 To begin a new report, click 'New Project' and select 'Upload Project'. There is a .zip file available at Z:\Templates\Report that can be uploaded for this purpose. It is also possible to download the latest report template from https://github.com/HughParsonage/grattex.
 
+Note that ShareLaTeX updates in real time. This means it is not necessary to save your work as you go.
+
 # Navigating the ShareLaTeX editor
 
 The editor is divided into three windows. It is possible to manually adjust the width of each (e.g. some prefer the output window to be larger, while others prefer the source code to be larger).
@@ -65,9 +67,9 @@ There are a number of ways you can add a new reference to a bibliography.
 
 ### From scratch
 
-LaTeX has many reference types that can be added to a bibliography, but nearly all references can be inserted using one of two types: 'misc' (miscellaneous - best for reports, websites, etc.) 'article' (for journal and newspaper articles). To insert a new reference into your bibliography from scratch, copy and paste one of the following lines of code and edit accordingly:
+LaTeX has many reference types that can be added to a bibliography, but nearly all references can be inserted using one of two types: 'misc' (miscellaneous - best for reports, websites, etc.) 'article' (for journal and newspaper articles). To insert a new reference into your bibliography from scratch, copy and paste one of the following lines of code into the `.bib` file (at the top of the file is fine) and edit accordingly:
 
-`@misc{dixonnassios2016companytax,`  
+`@misc{referencekey,`  
 `   title={Modelling the impacts of a cut to company tax in Australia},`  
 `   author={Dixon, J. M. and Nassios, J.},`  
 `   year={2016},`  
@@ -75,20 +77,26 @@ LaTeX has many reference types that can be added to a bibliography, but nearly a
 `   url={http://www.copsmodels.com/ftp/workpapr/g-260.pdf}`  
 `}`
 
-`@article{bloom2010management,`  
-`  title={Why do management practices differ across firms and countries?},`  
-`  author={Bloom, N. and Van Reenen, J.},`  
-`  journal={The Journal of Economic Perspectives},`  
-`  volume={24},`  
-`  number={1},`  
-`  pages={203--224},`  
-`  year={2010},`  
-`  url={https://www.aeaweb.org/articles?id=10.1257/jep.24.1.203}`  
+`@article{referencekey,`  
+`   title={Why do management practices differ across firms and countries?},`  
+`   author={Bloom, N. and Van Reenen, J.},`  
+`   journal={The Journal of Economic Perspectives},`  
+`   volume={24},`  
+`   number={1},`  
+`   pages={203--224},`  
+`   year={2010},`  
+`   url={https://www.aeaweb.org/articles?id=10.1257/jep.24.1.203}`  
 `}`
+
+It is not necessary to include every field in the bibliography entry. Note that each field is separated by a comma, not the line break &ndash; if you exclude the comma between any fields you will encounter an error. For the referencekey, you are free to type anything, but it is good practice to use 'AuthorYearTitle', e.g. 'Bloom2010Management' for the example above.
 
 ### From Google Scholar
 
+If you find an article on Google Scholar, it is possible to import this into your bibliography. From the search page, find the article, click 'cite', then 'import into BibTeX'. From here, just copy the code straight into your `.bib` file. However, there are often mistakes in the fields, so it is a good idea to check.
+
 ### From Mendeley or an external reference manager (e.g. JabRef)
+
+
 
 ### Insert a reference into the document
 
