@@ -65,15 +65,26 @@ There are a number of ways you can add a new reference to a bibliography.
 
 ### From scratch
 
-LaTeX has many reference types that can be added to a bibliography, but nearly all references can be inserted using one of two types: 'misc' (miscellaneous) 'article'. To insert a new reference into your bibliography from scratch, copy and paste the following code and edit accordingly:
+LaTeX has many reference types that can be added to a bibliography, but nearly all references can be inserted using one of two types: 'misc' (miscellaneous - best for reports, websites, etc.) 'article' (for journal and newspaper articles). To insert a new reference into your bibliography from scratch, copy and paste one of the following lines of code and edit accordingly:
 
-`@misc{dixonnassios2016companytax,  
- title={Modelling the impacts of a cut to company tax in Australia},`
- author={Dixon, J. M. and Nassios, J.},
- year={2016},
- note={Centre of Policy Studies Working Paper No. G-260, April 2016},
- url={http://www.copsmodels.com/ftp/workpapr/g-260.pdf}
- }
+`@misc{dixonnassios2016companytax,`  
+`   title={Modelling the impacts of a cut to company tax in Australia},`  
+`   author={Dixon, J. M. and Nassios, J.},`  
+`   year={2016},`  
+`   note={Centre of Policy Studies Working Paper No. G-260, April 2016},`  
+`   url={http://www.copsmodels.com/ftp/workpapr/g-260.pdf}`  
+`}`
+
+`@article{bloom2010management,`  
+`  title={Why do management practices differ across firms and countries?},`  
+`  author={Bloom, N. and Van Reenen, J.},`  
+`  journal={The Journal of Economic Perspectives},`  
+`  volume={24},`  
+`  number={1},`  
+`  pages={203--224},`  
+`  year={2010},`  
+`  url={https://www.aeaweb.org/articles?id=10.1257/jep.24.1.203}`  
+`}`
 
 ### From Google Scholar
 
