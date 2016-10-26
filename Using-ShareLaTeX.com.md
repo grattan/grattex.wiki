@@ -123,7 +123,17 @@ If you find inserting references using code challenging, there is a desktop prog
 
 To insert a reference(s) as a footnote, use the following code:
 
-`\footcite{source1}` or `\footcites{source1}{source2}` or `\footcites[][11]{source1}[][22--35]{source2}`
+```latex
+\footcite{source1}
+```
+or 
+```latex
+\footcites{source1}{source2}
+```
+or
+```latex
+\footcites[][11]{source1}[][22--35]{source2}
+```
 
 where 'source1' and 'source2' are the reference keys in the `.bib` file. Including `[][##]` will add page numbers to the reference (the example above would produce p. 11 and pp. 22-35).
 
