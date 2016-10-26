@@ -13,15 +13,27 @@ To begin a new report, click 'New Project' and select 'Upload Project'. There is
 
 Note that ShareLaTeX updates in real time. This means it is not necessary to save your work as you go.
 
+## Adding co-authors
+
+If you are the 'owner' of the document, you can invite others to collaborate. If you have a document open in ShareLaTeX, there is an icon you can click near the top right to add collaborators.
+
 # Navigating the ShareLaTeX editor
 
 The editor is divided into three windows. It is possible to manually adjust the width of each (e.g. some prefer the output window to be larger, while others prefer the source code to be larger).
 
+## Repository
+
 On the left is the 'repository', containing all the files used in the creation of the document: those containing text/source code (`.tex` files), the bibliography (`.bib`), charts and images (saved as PDFs under 'atlas'), and the Grattan report formatting (`grattan.cls`).
+
+## Source code
 
 The middle window contains the source code of the file that is currently open (highlighted in the repository). You can open the source code of a different file simply by clicking on it in the repository. The file 'main.tex' is the file that ShareLaTeX will compile whenever you click 'recompile', even if another file is open at the time. ShareLaTeX also gives you line numbers in your source code, which can be useful when dealing with compile errors.
 
+## Output
+
 The window on the right gives you a preview of the most recently compiled document (the PDF output). It is also possible to download this PDF if you prefer to view it at a higher resolution. Note that double clicking anywhere on text in the PDF will take you to the location in the source code.
+
+## Menu
 
 The menu can be found at the top left of the screen. From here it is possible to change the font size and colour scheme of the editor, as well as link your Dropbox, GitHub, and Mendeley accounts.
 
@@ -53,7 +65,7 @@ To put your chart in a figure environment, copy and paste the following code and
 `\source{Grattan analysis of \textcites{source1}{source2}}`  
 `\end{figure}`
 
-where 'X' refers to the slide number of the chart, 'chartpack.pdf' is the filename of the chartpack, 'fig:chartXref' is the cross-reference label applied to the chart, while 'source1' and 'source2' are reference keys.
+where 'X' refers to the slide number of the chart, 'chartpack.pdf' is the filename of the chartpack, 'fig:chartXref' is the cross-reference label applied to the chart, while 'source1' and 'source2' are reference keys (use '\textcite{}' rather than 'textcites{}{}' if you only have a single source).
 
 If you make an update to your charts in PowerPoint, all you need to do it overwrite the `.pdf` file and LaTeX will update the charts on the next compile.
 
@@ -96,9 +108,19 @@ If you find an article on Google Scholar, it is possible to import this into you
 
 ### From Mendeley or an external reference manager (e.g. JabRef)
 
+ShareLaTeX integrates with a reference manager called Mendeley. If you sign up for a Mendeley account, this can be synced to your ShareLaTeX account &ndash; a `.bib` file will be created with all of the references that are stored in your Mendeley account.
 
+If you find inserting references using code challenging, there is a desktop program called '[JabRef](https://sourceforge.net/projects/jabref/ "JabRef")' that operates similarly to EndNote in the way that references are entered. Because it is run on the desktop, the bibliography should be managed by a single team member (to avoid conflicts).
 
 ### Insert a reference into the document
+
+To insert a reference(s) as a footnote, use the following code:
+
+`\footcite{source1}` or `\footcites{source1}{source2}` or `\footcites[][11]{source1}[][22--35]{source2}`
+
+where 'source1' and 'source2' are the reference keys in the `.bib` file. Including [][##] will add page numbers to the reference.
+
+To insert a reference in the text, within a chart source, or within a longer footnote, use `\textcite{}` or `\textcites{}{}` in the same way.
 
 # Editing and version control
 
