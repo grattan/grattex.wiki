@@ -59,16 +59,16 @@ where 'chartpack.pdf' is the filename of your chartpack, and 'X' is the page num
 To put your chart in a figure environment, copy and paste the following code and edit accordingly:
 
 ```latex
-\begin{figure}  
-\caption{Chart title}  
-\units{Chart subtitle}  
-\includegraphics[page=X]{atlas/chartpack.pdf} \label{fig:chartXref}  
-\notes{Notes}  
-\source{Grattan analysis of \textcites{source1}{source2}}  
+\begin{figure}
+\caption{Chart title}
+\units{Chart subtitle}
+\includegraphics[page=X]{atlas/chartpack.pdf} \label{fig:chartXref}
+\notes{Notes}
+\source{Grattan analysis of \textcites{source1}{source2}}
 \end{figure}
 ```
 
-where 'X' refers to the slide number of the chart, 'chartpack.pdf' is the filename of the chartpack, 'fig:chartXref' is the cross-reference label applied to the chart, while 'source1' and 'source2' are reference keys (use ```latex \textcite{}``` rather than ```latex \textcites{}{}``` if you only have a single source).
+where 'X' refers to the slide number of the chart, 'chartpack.pdf' is the filename of the chartpack, 'fig:chartXref' is the cross-reference label applied to the chart, while 'source1' and 'source2' are reference keys (use `\textcite{}` rather than `\textcites{}{}` if you only have a single source).
 
 If you make an update to your charts in PowerPoint, all you need to do it overwrite the `.pdf` file and LaTeX will update the charts on the next compile.
 
@@ -76,7 +76,7 @@ If you make an update to your charts in PowerPoint, all you need to do it overwr
 
 References are stored in a `.bib` file. The template includes a file `bibliography.bib` with some example references, but it is possible to add a new bibliography (and there is no limit to how many bibliographies you can have). To add a new bibliography, click 'new file' and save it to your repository using a `.bib` extension. You will need to add a line to 'preamble.tex' to ensure that LaTeX will read your bibliography:
 
-`\addbibresource{bibliography_name.bib}`
+\addbibresource{bibliography_name.bib}
 
 There are a number of ways you can add a new reference to a bibliography.
 
@@ -84,24 +84,28 @@ There are a number of ways you can add a new reference to a bibliography.
 
 LaTeX has many reference types that can be added to a bibliography, but nearly all references can be inserted using one of two types: 'misc' (miscellaneous - best for reports, websites, etc.) 'article' (for journal and newspaper articles). To insert a new reference into your bibliography from scratch, copy and paste one of the following lines of code into the `.bib` file (at the top of the file is fine) and edit accordingly:
 
-`@misc{referencekey,`  
-`   title={Modelling the impacts of a cut to company tax in Australia},`  
-`   author={Dixon, J. M. and Nassios, J.},`  
-`   year={2016},`  
-`   note={Centre of Policy Studies Working Paper No. G-260, April 2016},`  
-`   url={http://www.copsmodels.com/ftp/workpapr/g-260.pdf}`  
-`}`
+```latex
+@misc{referencekey,
+   title={Modelling the impacts of a cut to company tax in Australia},
+   author={Dixon, J. M. and Nassios, J.},
+   year={2016},
+   note={Centre of Policy Studies Working Paper No. G-260, April 2016},
+   url={http://www.copsmodels.com/ftp/workpapr/g-260.pdf}
+}
+```
 
-`@article{referencekey,`  
-`   title={Why do management practices differ across firms and countries?},`  
-`   author={Bloom, N. and Van Reenen, J.},`  
-`   journal={The Journal of Economic Perspectives},`  
-`   volume={24},`  
-`   number={1},`  
-`   pages={203--224},`  
-`   year={2010},`  
-`   url={https://www.aeaweb.org/articles?id=10.1257/jep.24.1.203}`  
-`}`
+```latex
+@article{referencekey,
+   title={Why do management practices differ across firms and countries?},
+   author={Bloom, N. and Van Reenen, J.},
+   journal={The Journal of Economic Perspectives},
+   volume={24},
+   number={1},
+   pages={203--224},
+   year={2010},
+   url={https://www.aeaweb.org/articles?id=10.1257/jep.24.1.203}
+}
+```
 
 It is not necessary to include every field in the bibliography entry. Note that each field is separated by a comma, not the line break &ndash; if you exclude the comma between any fields you will encounter an error. For the referencekey, you are free to type anything, but it is good practice to use 'AuthorYearTitle', e.g. 'Bloom2010Management' for the example above.
 
