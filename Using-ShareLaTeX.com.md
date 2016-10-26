@@ -27,11 +27,25 @@ The menu can be found at the top left of the screen. From here it is possible to
 
 ## Adding a chapter
 
-The report template has four `.tex` files for chapters (named chap1, chap2, chap3, chap4). The file 'main.tex' links to these files using '\input chap1', '\input chap2', etc. If you want to change the name of the chapters, right click on the chapter file in the repository and select 'rename'. You will also need to rename the file in 'main.tex'. 
+The report template has four `.tex` files for chapters (named chap1, chap2, chap3, chap4). The file 'main.tex' links to these files using `\input chap1`, `\input chap2`, etc. If you want to change the name of the chapters, right click on the chapter file in the repository and select 'rename'. You will also need to rename the file in 'main.tex'. 
 
-Underneath the menu at the top left of the screen is an icon that lets you insert a 'new file'. You will need to include the extension (`.tex`) when naming the file. Having created a new chapter, you will then need to edit 'main.tex' &ndash; type '\input new_chapter' (where 'new_chapter' is the name of the file you've created) in the location where you want this chapter to appear.
+Underneath the menu at the top left of the screen is an icon that lets you insert a 'new file'. You will need to include the extension (`.tex`) when naming the file. Having created a new chapter, you will then need to edit 'main.tex' &ndash; type `\input new_chapter` (where 'new_chapter' is the name of the file you've created) in the location where you want this chapter to appear.
 
 ## Adding charts
+
+Charts should be included as `.pdf` files. If you use PowerPoint to create charts, save your chartpack to the folder 'atlas' as a PDF file (the easiest way to do this is via the Dropbox folder where your document is stored). Unlike `.tex` files, you cannot simultaneous edit PowerPoint files that are stored in ShareLaTeX. If you have multiple people working on charts, it is best to use multiple files.
+
+To insert a chart from the chartpack, use the command:
+
+`\includegraphics[page=X]{atlas/chartpack.pdf}`
+
+where 'chartpack.pdf' is the filename of your chartpack, and 'X' is the page number of the chart you want to insert.
+
+To put your chart in a figure environment, the full code is:
+
+`\begin{figure}`
+
+`\caption{Figure Title}`
 
 ## Adding references
 
