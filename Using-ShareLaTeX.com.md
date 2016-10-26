@@ -50,20 +50,23 @@ Underneath the menu at the top left of the screen is an icon that lets you inser
 Charts should be included as `.pdf` files. If you use PowerPoint to create charts, save your chartpack to the folder 'atlas' as a PDF file (the easiest way to do this is via the Dropbox folder where your document is stored). Unlike `.tex` files, you cannot simultaneous edit PowerPoint files that are stored in ShareLaTeX. If you have multiple people working on charts, it is best to use multiple files.
 
 To insert a chart from the chartpack, use the command:
-
-`\includegraphics[page=X]{atlas/chartpack.pdf}`
+```latex
+\includegraphics[page=X]{atlas/chartpack.pdf}
+```
 
 where 'chartpack.pdf' is the filename of your chartpack, and 'X' is the page number of the chart you want to insert.
 
 To put your chart in a figure environment, copy and paste the following code and edit accordingly:
 
-`\begin{figure}`  
-`\caption{Chart title}`  
-`\units{Chart subtitle}`  
-`\includegraphics[page=X]{atlas/chartpack.pdf} \label{fig:chartXref}`  
-`\notes{Notes}`  
-`\source{Grattan analysis of \textcites{source1}{source2}}`  
-`\end{figure}`
+```latex
+\begin{figure}  
+\caption{Chart title}  
+\units{Chart subtitle}  
+\includegraphics[page=X]{atlas/chartpack.pdf} \label{fig:chartXref}  
+\notes{Notes}  
+\source{Grattan analysis of \textcites{source1}{source2}}  
+\end{figure}
+```
 
 where 'X' refers to the slide number of the chart, 'chartpack.pdf' is the filename of the chartpack, 'fig:chartXref' is the cross-reference label applied to the chart, while 'source1' and 'source2' are reference keys (use '\textcite{}' rather than 'textcites{}{}' if you only have a single source).
 
