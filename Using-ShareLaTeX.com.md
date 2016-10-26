@@ -15,7 +15,7 @@ To begin a new report, click 'New Project' and select 'Upload Project'. There is
 
 The editor is divided into three windows. It is possible to manually adjust the width of each (e.g. some prefer the output window to be larger, while others prefer the source code to be larger).
 
-On the left is the 'repository', containing all the files used in the creation of the document: those containing text/source code (.tex files), the bibliography (.bib), charts and images (saved as PDFs under 'atlas'), and the Grattan report formatting (grattan.cls).
+On the left is the 'repository', containing all the files used in the creation of the document: those containing text/source code (`.tex` files), the bibliography (`.bib`), charts and images (saved as PDFs under 'atlas'), and the Grattan report formatting (`grattan.cls`).
 
 The middle window contains the source code of the file that is currently open (highlighted in the repository). You can open the source code of a different file simply by clicking on it in the repository. The file 'main.tex' is the file that ShareLaTeX will compile whenever you click 'recompile', even if another file is open at the time. ShareLaTeX also gives you line numbers in your source code, which can be useful when dealing with compile errors.
 
@@ -26,6 +26,10 @@ The menu can be found at the top left of the screen. From here it is possible to
 # Adding new elements to the document
 
 ## Adding a chapter
+
+The report template has four `.tex` files for chapters (named chap1, chap2, chap3, chap4). The file 'main.tex' links to these files using '\input chap1', '\input chap2', etc. If you want to change the name of the chapters, right click on the chapter file in the repository and select 'rename'. You will also need to rename the file in 'main.tex'. 
+
+Underneath the menu at the top left of the screen is an icon that lets you insert a 'new file'. You will need to include the extension (`.tex`) when naming the file. Having created a new chapter, you will then need to edit 'main.tex' &ndash; type '\input new_chapter' (where 'new_chapter' is the name of the file you've created) in the location where you want this chapter to appear.
 
 ## Adding charts
 
