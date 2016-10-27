@@ -10,6 +10,22 @@ http://tex.stackexchange.com/ for an excellent Q&A site for advanced questions.
 
 Firstly, you need to prepare the image you want to include as your figure. 
 
+Once your image (which will almost always be a pdf) is prepared, put it in a directory, called `atlas`, as a subdirectory of the folder containing your LaTeX file. Let's assume your chart is called `mychart.pdf`
+
+Then, *immediately after the paragraph where you first refer to the figure in the body text*, write
+
+```latex
+\begin{figure}
+\caption{The caption in bold\label{fig:mychart}}
+\units{If applicable, the units or y-axis of the chart}
+\includegraphics{atlas/mychart.pdf}
+\noteswithsource{The notes accompanying the chart}%
+{Any source information, using \textcite if required}
+```
+
+**N.B.** If your figure doesn't require notes, or doesn't require source, you should write `\notes` or `\source`, as required. But do not write `\notes` and `\source` in the same figure environment. 
+
+
 
 # Cross-references
 
