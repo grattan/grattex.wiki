@@ -2,6 +2,8 @@ This page shows you how to use the ShareLaTeX.com IDE for Grattan reports.
 
 # How to get started 
 
+## Register for ShareLaTeX
+
 Open an account on https://www.sharelatex.com/register. It is free to register, but talk to AMac about getting a paid account, which has the following features:
 * Dropbox and GitHub sync
 * full history and track changes
@@ -9,7 +11,17 @@ Open an account on https://www.sharelatex.com/register. It is free to register, 
 * faster compile time
 * bibliography search
 
-To begin a new report, click 'New Project' and select 'Upload Project'. There is a .zip file available at Z:\Templates\Report that can be uploaded for this purpose. It is also possible to download the latest report template from https://github.com/HughParsonage/grattex.
+To begin a new report, first go to https://github.com/HughParsonage/grattex/releases/ The page should look like
+
+![grattex-release-page](https://cloud.githubusercontent.com/assets/8111628/19752183/286dc326-9c47-11e6-9d23-cad0f10c8b4c.PNG)
+
+Under the latest release, download the `.zip` file.
+
+
+
+Then go to https://www.sharelatex.com/project and Create New Project or New Project > Upload project. Choose the .zip file button and upload your .zip file. 
+
+click 'New Project' and select 'Upload Project'. There is a .zip file available at Z:\Templates\Report that can be uploaded for this purpose. It is also possible to download the latest report template from https://github.com/HughParsonage/grattex.
 
 Note that ShareLaTeX updates in real time. This means it is not necessary to save your work as you go.
 
