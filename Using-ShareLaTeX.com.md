@@ -166,13 +166,46 @@ First, you need to add two commands that allow you to add comments:
 
 Replace 'name' with your own Name. You can also change the background colour of the comments (Color1, Color2, Color3 and Color4 are usually best).
 
-There are two types of comments. A margin comment (`\name`) will appear in the document margin, while an inline comment (`\namei`) will appear within the text. You cannot use margin comments within footnotes, boxes or figure environments &ndash; use inline comments instead.
+There are two types of comments. A margin comment (`\name`) will appear in the document margin, while an inline comment (`\namei`) will appear within the text. You cannot use margin comments within footnotes, the overview, boxes or figure environments &ndash; use inline comments instead. Comments are also listed at the beginning of the document. 
+
+To turn off all comments in the document, go to 'preamble.tex' and change:
+```latex
+\usepackage{todonotes}
+```
+to
+```latex
+\usepackage[disable]{todonotes}
+```
+
+(it is still a good idea to remove comments as they are resolved, and ensure the final `.tex` file has no remaining comments).
 
 ## Using track changes
 
+ShareLaTeX automatically tracks all changes of LaTeX files (`.tex`, `.bib`, and `.cls`) by user &ndash; use the icon in the top right corner to view changes (you can select the start and end point of changes you wish to view). This is quite useful to see which part of the report others are working on as well as viewing any recent changes. You can specify the beginning and end point of the changes you wish to view.
+
+The downside of the track changes feature is that it does not allow for in-line editing while track changes are being viewed. If you have multiple monitors, one option is to open a separate ShareLaTeX window on each screen and use one screen to view track changes, and the other screen to edit.
+
 ## Saving a pre-edited version
 
-# Backups
+When the document is first sent for editing, an advantage of ShareLaTeX is that all co-authors can continue working on the document &ndash; it is not necessary to cease working on the document until all edits are complete. As an example of how this might work, the editor could edit Chapter 1 while the team continues working on other chapters. Once the Chapter 1 edits are complete, the editor can move onto Chapter 2, while someone from the team can review the edits of Chapter 1. This process then continues for all chapters.
+
+Nonetheless, it is a good idea to save a pre-edited version of each chapter that can be compared to the post-edited version. While track changes can be used to view edits, it is easier to copy and paste original text from a pre-edited version (if desired).
+
+There are a number of ways of saving a pre-edited version:
+
+### Create a backup offline
+
+Under the menu, choose 'Download, Source' and save the file to your hard drive (or to a separate dropbox folder).
+
+### Create a backup on ShareLaTeX
+
+Under the menu, choose 'Action, Copy Project', and choose an appropriate name (e.g. Project Name Date pre-chap1-edits). A separate document will be stored in ShareLaTeX with the current state of the project.
+
+### Create a backup on GitHub
+
+There are two major advantages of using GitHub as a backup for ShareLaTeX. The first is that you can 'save' the current state of the project at any point in time (e.g. immediately before and after each chapter is edited), and all of these states can be viewed at any point in the future. The second is that you can compare two alternative states of the project and easily view the differences (this is similar to viewing track changes).
+
+To use GitHub as a backup, you need to link a GitHub account (menu, sync, GitHub). Talk to HP about using the Grattan GitHub account. Whenever you wish to save a current version of the project, use 'menu, sync, GitHub' and 'push changes to GitHub'.
 
 # Debugging (specific to ShareLaTeX)
 
