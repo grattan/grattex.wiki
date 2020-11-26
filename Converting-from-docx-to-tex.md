@@ -25,3 +25,10 @@ pandoc --no-wrap --chapters -s foo.docx -o bar.tex
 (if `pandoc` complains about `--no-wrap` try `--wrap=none`.)
 
 The `--no-wrap` tells pandoc to put all paragraphs on a single line, rather than line-breaking where the `docx` line-broke. `--chapters` says that the highest level of sections is `\chapter` not `\section`.)
+
+
+> Edit:
+the above command is expired, use this one instead:
+```bash
+pandoc --wrap=none --top-level-division=chapter -s main.docx -o main.tex
+```
